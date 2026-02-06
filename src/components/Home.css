@@ -1,0 +1,45 @@
+.home {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .hero-image {
+    margin: 20px 0;
+  }
+  
+  .hero-image img {
+    max-width: 100%;
+    border-radius: 8px;
+  }
+  
+  .featured-books {
+    background-color: #ecf0f1;
+    margin: 40px 0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .featured-books-list {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+  
+  .featured-book {
+    margin: 10px;
+    text-align: center;
+  }
+  
+  .featured-book img {
+    width: 150px;
+    height: 225px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .featured-book p {
+    margin-top: 10px;
+    font-size: 0.9em;
+  }
